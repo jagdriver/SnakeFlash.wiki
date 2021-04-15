@@ -32,6 +32,7 @@
     6. [Isolated Swarm network](#isolated)
     7. [Automated Certificate handling](#certgen)
     8. [Configuration documentation](#configdocumentation)
+7. [Flash Configuration](#flashconfiguration)
 
 ## SnakeHome <a name="introduction"></a>
 SnakeHome is the platform for hobbyist, who want the possibility to create their own IoT devices, but lack the background infrastructure, to integrate these devices into a manageable platform. I've put together some of the best tools available, written som apps, services, sketches and scripts, tested a lot, out came the SnakeHome management system, and it's free.
@@ -172,9 +173,9 @@ The initial setup and flashing of the SnakeHome Swarm includes below steps.
 
 - Next, read the documentation on Swarm Configuration before going into actual setup steps.
 
-- Download the latest HypriotOS from this url https://blog.hypriot.com/downloads/
+- Download the latest SnakeOS from this url https://to be inserted/
 
-- Format an MicroSD card, preferrably 16GB, and give it the name HypriotOS. Se the format description here.
+- Format an MicroSD card, preferrably 32GB (SanDisk Extreme 32GB is tested and ok). Se the format description here.
 
 - Edit swarmproperties.mvf but be carefull not to jeopardise the file.
 
@@ -205,7 +206,9 @@ test test
 ![Swarm Illustration](https://github.com/jagdriver/SnakeFlash/blob/master/Artifacts/Swarm.png)
 
 
+## Flash Configuration <a name="flashconfiguration"></a>
 
+The configuration ...
 
 
 
