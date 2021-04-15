@@ -30,3 +30,4 @@
     6. [Isolated Swarm network](#isolated)
     7. [Automated Certificate handling](#certgen)
     8. [Configuration documentation](#configdocumentation)
+7. [Flash Configuration](#flashconfiguration)
