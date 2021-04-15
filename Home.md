@@ -1,4 +1,4 @@
-![HomeGuide Dashboard](/Artifacts/wavesnake.png)
+![HomeGuide Dashboard](https://github.com/jagdriver/SnakeFlash/blob/master/Artifacts/wavesnake.png)
 
 # Table of contents
 1. [Introduction](#introduction)
