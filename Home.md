@@ -151,7 +151,7 @@ The initial setup and flashing of the SnakeHome Swarm includes below steps.
 - Execute ./flash-config.zsh. Read the flash config instruction here.
 
 ### Flashing to SD cards <a name="flash"></a>
-Run flash-swarm.zsh to flash the node images to micro SD cards, please have the cards ready an properly marked, 1 to 4. You can flash all at once, or one at a time.
+Run flash-config.zsh to flash the node images to micro SD cards, please have the cards ready an properly marked, 1 to 4. You can flash all at once, or one at a time.
 
 ### Booting the RPI's <a name="boot"></a>
 Put the SD cards in Your Raspberry Pi's and turn them on.
@@ -166,7 +166,6 @@ The next step is to install Docker Images and instantiating Containers from with
 
 The configuration starts with preparing the information going into the configuration process. 
 You can find the properties in the file Artifacts/swarmconfig.mvf.
-test test
 
 
 ## Swarm Illustration <a name="swarmillustration"></a>
@@ -175,7 +174,7 @@ test test
 
 ## Flash Configuration <a name="flashconfiguration"></a>
 
-The configuration ...
+Configuring the Flash Setup.
 
 **WaveSnake Flash Configuration Utility v1.0.7**
 
