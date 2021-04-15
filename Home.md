@@ -210,6 +210,37 @@ test test
 
 The configuration ...
 
+**WaveSnake Flash Configuration Utility v1.0.7**
+
+This utility will prepare a Flash configuration file for a
+single swarm node, by prompting for configuration parameters.
+
+
+
+_____________________________________________ Visited Menu's ______________________________________________________________________
+
+ | Eth0 [-] | WLan0[-] | WiFi[-] | DNS[-] DynDns[-] | Manager[-] | USB[-] | EDIT[-] | DATE[-] | ManagerNode[-] | WorkerNode[-] 
+ | DNS Strings[-] | NodeNames[-] | SSH[-]
+___________________________________________________________________________________________________________________________________
+
+
+**Main Menu**
+1) Load_Configuration_File  5) Select_Node_Template
+2) Configure_Manager_Node   6) Detail_Menu
+3) Configure_Worker_Node    7) CopyStacks
+4) Flash_to_SDCard	    8) Quit
+#? 
+
+**Detail Menu**
+1) Configure_WiFi_Network	 8) Hide_Password
+2) Configure_Internal_Network	 9) Show_Password
+3) Configure_DNS		10) Get_USB_ID
+4) Configure_Dynamic_DNS	11) Generate_ssh_key
+5) Change_Node_Names		12) Set_Date
+6) Configure_USB_Drives		13) Quit
+7) List_Properties
+#? 
+
 
 
 
