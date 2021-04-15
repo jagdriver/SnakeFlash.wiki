@@ -63,7 +63,7 @@ ESP development environment consists of:
 3. Extension 
 
 ### RPI hardware <a name="rpihardware"></a>
-RaspberryPI hardware are rapildy developing and as of now, the hardware of choice is RPI 4 with 4 GB memory. Resonoly priced at 480 DKr. 
+RaspberryPI hardware are rapildy developing and as of now, the hardware of choice is RPI 4 with 4 GB memory. Resonably priced at 480 DKr. 
 
 #### List of hardware <a name="hardwarelist"></a>
 
