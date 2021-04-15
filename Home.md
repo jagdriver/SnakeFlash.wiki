@@ -202,7 +202,7 @@ test test
 
 
 ## Swarm Illustration <a name="swarmillustration"></a>
-![Swarm Illustration](/Artifacts/Swarm.png)
+![Swarm Illustration](Artifacts/Swarm.png)
 
 
 
