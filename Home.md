@@ -67,7 +67,7 @@ RaspberryPI hardware are rapildy developing and as of now, the hardware of choic
 
 #### List of hardware <a name="hardwarelist"></a>
 
-| Hardware                | Count         | Prise DKr           |
+| Hardware                | Count         | Price DKr           |
 | ----------------------- | ------------- | ------------------- |  
 | RPI 3B or 4B            | 4             | 1200-2000           |
 | Micro SD Card 32 GB     | 4             | 200                 |
